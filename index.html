@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+
+  <body>
+    <h1 id="title">English Lessons Sign Up</h1>
+    <p id="description">Fill in the following in the sign up form and we'll contact you within the next 1-3 business days.</p>
+
+    <form id="survey-form">
+      <label id="name-label">
+        Full Name:
+        <input id="name" type="text" placeholder="e.g. John Doe" required>
+      </label>
+
+      <label id="email-label">
+        Email:
+        <input id="email" type="email" placeholder="example@email.com" required>
+      </label>
+
+      <label id="number-label">
+        Phone Number:
+        <input 
+        id="number" 
+        type="number" 
+        placeholder="123456789"
+        min="6"
+        max="12">
+      </label>
+
+      <fieldset>
+        <legend>What level of English do you have?</legend>
+        <label>
+          CEFR Level:
+          <select name="level" id="dropdown" required>
+            <option value="a1" name="level-a1">A1</option>
+            <option value="a2" name="level-a2">A2</option>
+            <option value="b1" name="level-b1">B1</option>
+            <option value="b2" name="level-b2">B2</option>
+            <option value="c1" name="level-c1">C1</option>
+            <option value="c2" name="level-c2">C2</option>
+            <option value="unsure" name="level-unsure">Unsure</option>
+          </select>
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Have you studied English before?</legend>
+        <input type="radio" id="yes" name="previous-study" value="yes">
+        <label for="yes">Yes</label>
+        <input type="radio" id="no" name="previous-study" value="no">
+        <label for="no">No</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>What are you looking for?</legend>
+        <label id="english-type">
+          <input type="checkbox" value="general-english" name="type1">
+          General English
+        </label>
+
+        <label id="english-type">
+          <input type="checkbox" value="conversation" name="type2">
+          Conversation/Speaking
+        </label>
+
+        <label id="english-type">
+          <input type="checkbox" value="business" name="type3">
+          Business English
+        </label>
+
+        <label id="english-type">
+          <input type="checkbox" value="academic" name="type4">
+          Academic English
+        </label>
+
+        <label id="english-type">
+          <input type="checkbox" value="exam" name="type5">
+          Exam
+        </label>
+      </fieldset>
+
+      <p>Please tell us a little more about yourself to help us understand your level.</p>
+      <textarea
+        id="test"
+        name="test"
+        rows="4"
+        cols="50"
+        placeholder="e.g. Where are you from? What are your hobbies?"       required></textarea>
+      <button id="submit" type="submit">Submit</button>
+    </form>
+  </body>
+</html>
